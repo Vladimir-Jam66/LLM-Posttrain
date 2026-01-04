@@ -19,8 +19,8 @@ Join our AI team! 🚀 We're hiring Post-training Engineers, RLHF Researchers &a
 - ✅ 弹性工作 + 技术大会赞助 + 开源鼓励政策  
 
 ## 📬 如何加入？
-👉 **直接发邮件至**：`ai-jobs@xiaohongshu.com`  
+👉 **直接发邮件至**：`jieyumo@xiaohongshu.com`  
 📌 邮件标题：`[Post-train] 姓名 - 方向（如 RLHF/安全对齐）`  
 📎 附上：简历 + GitHub 主页 / 技术博客 / 论文链接（如有）
-
+☎️ 电话/微信：19857517746 欢迎随时沟通（秒回）
 > 💬 或在 [Issues](https://github.com/yourname/jobs/issues) 留言提问（技术问题欢迎讨论！）
